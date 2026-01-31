@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* overflow: hidden; */
+    
+}
+
+.insta{
+    
+    height: 500px;
+    width: 350px;
+    border: 1px solid white;
+    background-color: #888282;
+    border-radius: 10px;
+    position: relative;
+}
+
+.stories{
+    height: 120px;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px 10px 0 0;
+    padding-top: 10px;
+    padding-left: 10px;
+    /* display: flex; */
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    /* overflow: auto; */
+    
+}
+
+.stories::-webkit-scrollbar {
+    display: none;
+}
+.story{
+    /* position: relative; */
+    /* position: absolute; */
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    border: 2px solid rgb(216, 70, 70);
+   /* margin-top: 10px; */
+}
+.story img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+}
+.display{
+    height: 100%;
+    width: 100%;
+    /* background-color: red; */
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    display: none;
+}
